@@ -1,0 +1,29 @@
+.problem-layout {
+  display: flex;
+  height: calc(100vh - 70px);
+}
+
+.problem-left {
+  width: 40%;
+  padding: 25px;
+  border-right: 1px solid #eee;
+  overflow-y: auto;
+  background: #ffffff;
+}
+
+.problem-right {
+  width: 60%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.success {
+  color: green;
+  font-weight: 600;
+}
+
+.error {
+  color: red;
+  font-weight: 600;
+}

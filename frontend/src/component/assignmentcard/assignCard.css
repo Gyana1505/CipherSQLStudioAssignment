@@ -1,0 +1,68 @@
+.assignmentTable {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.assignmentTable thead {
+  background: #f8f9fa;
+}
+
+.assignmentTable th {
+  text-align: left;
+  padding: 16px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #444;
+  border-bottom: 1px solid #eee;
+}
+
+.assignmentTable td {
+  padding: 16px;
+  font-size: 14px;
+  border-bottom: 1px solid #f2f2f2;
+  color: #333;
+}
+
+.assignmentRow {
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.assignmentRow:hover {
+  background: #b5bbc1;
+}
+
+.assignmentRow:active {
+  transform: scale(0.998);
+}
+
+.difficulty {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+  
+}
+
+/* Easy */
+.easy {
+  background: #e6f4ea;
+  color: #2e7d32;
+}
+
+/* Medium */
+.medium {
+  background: #fff4e5;
+  color: #ed6c02;
+}
+
+/* Hard */
+.hard {
+  background: #fdecea;
+  color: #d32f2f;
+}

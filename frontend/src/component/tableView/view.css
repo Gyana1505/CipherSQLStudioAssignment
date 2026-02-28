@@ -1,0 +1,27 @@
+.sample-data-section {
+  margin-top: 20px;
+}
+.sample-table {
+  margin-bottom: 20px;
+}
+.sample-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.sample-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.sample-table table,
+.sample-table th,
+.sample-table td {
+  border: 1px solid #ccc;
+}
+
+.sample-table th,
+.sample-table td {
+  padding: 6px;
+  text-align: left;
+}

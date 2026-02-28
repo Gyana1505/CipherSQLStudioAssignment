@@ -1,0 +1,20 @@
+.results-panel {
+  margin-top: 10px;
+  background: white;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #eee;
+  overflow-x: auto;
+}
+
+.results-panel table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.results-panel th,
+.results-panel td {
+  padding: 8px;
+  border: 1px solid #ddd;
+  font-size: 13px;
+}

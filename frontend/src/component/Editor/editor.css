@@ -1,0 +1,23 @@
+.editor-buttons {
+  margin: 15px 0;
+}
+
+.editor-buttons button {
+  margin-right: 10px;
+  padding: 8px 16px;
+  background: #ffa116;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.hint-btn {
+  background: #333;
+}
+.hint-box {
+  margin-top: 20px;
+  padding: 12px;
+  background: #fff3cd;
+  border-radius: 6px;
+}
